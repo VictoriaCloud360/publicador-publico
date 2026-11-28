@@ -1,0 +1,79 @@
+==============================================================
+  PUBLICADOR METRICOOL
+  Prepara, revisa y programa publicaciones en Facebook,
+  Instagram y Google desde un solo lugar.
+==============================================================
+
+
+QUE ES
+------
+Una herramienta que arma las publicaciones por vos: escribe el
+texto, valida que no le falte nada, lo muestra para que lo
+apruebes, y recien entonces lo programa en Metricool.
+
+Si algo esta mal, te lo dice ANTES de publicar, no despues.
+
+
+QUE HACE
+--------
+- Arma el texto de la publicacion y lo revisa contra tus reglas
+- Avisa si falta el WhatsApp, el sitio, los hashtags o la oferta
+- Programa en Facebook, Instagram y Google a la vez
+- Publica historias y carruseles
+- Lleva un registro de todo lo que se publico, con sus enlaces
+- Consulta cual es el mejor horario segun tus propias metricas
+- Genera imagenes verticales y portadas con los colores de tu marca
+
+
+QUE NECESITAS
+-------------
+1. Una cuenta de Metricool. Sirve la gratis.
+2. Node.js. Si no lo tenes, el instalador te abre la pagina
+   para que lo bajes. Es el unico requisito.
+3. Una computadora con Windows.
+
+
+COMO EMPEZAR (3 PASOS)
+----------------------
+1. Descomprimi esta carpeta donde quieras.
+
+2. Hace DOBLE CLIC en el archivo:   INSTALAR.bat
+
+3. Contesta tres preguntas:
+      - Como se llama tu marca
+      - Tu blogId de Metricool (el numero que aparece en la
+        direccion del navegador cuando abris Metricool)
+      - Tu WhatsApp con codigo de pais
+
+   Despues se abre el navegador: entra con tu cuenta de
+   Metricool y apreta "Autorizar". Eso es una sola vez.
+
+   Al final, si todo salio bien, dice LISTO.
+
+
+QUE NO HACE (para que no te sorprenda)
+--------------------------------------
+- No crea anuncios pagos. Eso se hace en Meta Ads Manager.
+- No puede borrar publicaciones: se borran desde Metricool o
+  desde la red social.
+- No inventa datos: si la pieza no dice un precio o una fecha,
+  no lo agrega.
+- Necesita internet para hablar con Metricool.
+
+
+DONDE ESTA EL RESTO
+-------------------
+Guia para instalar con detalle:
+   docs\INSTALACION.md
+
+Reglas y limites que descubrimos usando Metricool:
+   docs\APRENDIZAJES.md
+
+Manual tecnico del sistema:
+   publicador-metricool\README.md
+
+
+--------------------------------------------------------------
+Si algo falla, la ventana del instalador queda abierta a
+proposito: copia el texto rojo y pedi ayuda con eso.
+--------------------------------------------------------------

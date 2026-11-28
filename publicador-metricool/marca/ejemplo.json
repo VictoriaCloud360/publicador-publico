@@ -1,0 +1,78 @@
+{
+  "_leeme": "Tu identidad de marca. Copiá este archivo a <tu-marca>.json y editá los valores. Todo lo que el sistema genera (placas, historias, portadas) toma los colores de acá.",
+  "institucion": {
+    "nombre": "Mi Marca",
+    "nombre_completo": "Mi Marca",
+    "pie": "Mi Marca  ·  Educación a Distancia",
+    "sitio": "https://ejemplo.com"
+  },
+  "colores": {
+    "yale_blue": {
+      "hex": "#1F3A5F",
+      "rgb": [
+        31,
+        58,
+        95
+      ],
+      "uso": "color dominante"
+    },
+    "air_force_blue": {
+      "hex": "#7D8CA3",
+      "rgb": [
+        125,
+        140,
+        163
+      ],
+      "uso": "secundario"
+    },
+    "lavender": {
+      "hex": "#E8E4DC",
+      "rgb": [
+        232,
+        228,
+        220
+      ],
+      "uso": "acento claro"
+    },
+    "blanco": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "uso": "texto principal"
+    }
+  },
+  "tipografias": {
+    "titulos": {
+      "estilo": "sans-serif negrita",
+      "uso": "títulos y botones"
+    },
+    "secundaria": {
+      "familia": "Open Sans / Helvetica",
+      "uso": "textos secundarios"
+    }
+  },
+  "estetica": "Limpia, seria y moderna.",
+  "tono_de_voz": {
+    "rasgos": [
+      "claridad",
+      "cercanía",
+      "profesionalismo"
+    ],
+    "registro": "voseo argentino"
+  },
+  "reglas_de_pieza": {
+    "zona_segura_vertical": {
+      "y_min": 200,
+      "y_max": 1300,
+      "x_min": 90,
+      "x_max": 930
+    },
+    "texto_minimo_px": 40,
+    "fps": 30,
+    "audio_lufs": -14,
+    "audio_pico_max_dbtp": -1
+  }
+}

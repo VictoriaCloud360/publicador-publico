@@ -1,0 +1,22 @@
+# Credenciales: nunca se suben
+.mcp-bridge/
+**/auth/
+*_tokens.json
+*_client_info.json
+.env
+
+# Dependencias y binarios
+node_modules/
+.pnpm-store/
+.video-skill/ffmpeg/
+.video-skill/*.zip
+**/__pycache__/
+*.pyc
+
+# Temporales y salidas
+_tmp/
+*.tmp
+*.log
+borradores/
+registro/
+_up_*.png

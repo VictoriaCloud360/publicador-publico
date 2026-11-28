@@ -1,0 +1,40 @@
+{
+  "_leeme": "Plantilla genérica. Copiala, renombrala y completá con los datos de TU marca. Todo lo que está entre < > hay que reemplazarlo.",
+
+  "proyecto": "<nombre-del-proyecto>",
+
+  "marca": {
+    "id": "<blogId de Metricool, solo números>",
+    "nombre": "<nombre de la marca en Metricool>",
+    "zona": "America/Argentina/Buenos_Aires"
+  },
+
+  "redes": ["facebook", "instagram", "gmb"],
+
+  "contacto": {
+    "whatsapp_texto": "+54 9 <código área> <número>",
+    "whatsapp_url": "https://wa.me/<país><área><número sin + ni espacios>",
+    "sitio": "https://<tu-sitio>"
+  },
+
+  "fuentes": {
+    "copies": "C:\\ruta\\donde\\estan\\los\\copies",
+    "imagenes": "C:\\ruta\\donde\\estan\\las\\imagenes"
+  },
+
+  "copy": {
+    "minChars": 300,
+    "maxChars": 1100,
+    "maxGmb": 1500,
+    "hashtagsMin": 6,
+    "hashtagsMax": 9,
+    "exigirPregunta": true,
+    "exigirVoseo": true
+  },
+
+  "auth": {
+    "configDir": "C:\\ruta\\donde\\mcp-remote\\guarda\\las\\credenciales"
+  },
+
+  "registro": "D:\\ruta\\de\\salida\\publicaciones.csv"
+}
