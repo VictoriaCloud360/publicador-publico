@@ -43,14 +43,14 @@ El nombre que ves arriba a la izquierda en Metricool.
 Abrí Metricool en el navegador y mirá la dirección. Dice algo así:
 
 ```
-https://app.metricool.com/...?blogId=3428376&userId=2720838
+https://app.metricool.com/...?blogId=1234567&userId=0000000
                                     ^^^^^^^
 ```
 
 Ese número es el blogId. Se escribe solo con números.
 
 **3. ¿Cuál es tu WhatsApp?**
-Con código de país y solo números. Ejemplo Argentina: `5493756412101`.
+Con código de país y solo números. Ejemplo Argentina: `5491100000000`.
 
 ## Lo que te va a pedir GitHub
 

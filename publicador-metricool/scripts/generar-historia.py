@@ -4,7 +4,7 @@ Genera una historia vertical 1080x1920 con los colores del kit de marca.
     python scripts/generar-historia.py --marca marca/ejemplo.json \
         --carrera "TURISMO" --subtitulo "Tecnicatura Superior" \
         --oferta1 "50% OFF en matrícula" --oferta2 "+15% OFF en las 3 primeras cuotas" \
-        --vigencia "Válido hasta el 30/11" --whatsapp "wa.me/5493756412101" \
+        --vigencia "Válido hasta el 30/11" --whatsapp "wa.me/5491100000000" \
         --salida ../reel-6-carreras/historias/turismo.png
 
 Instagram exige 9:16 exacto (0.5625). Esta pieza cumple.

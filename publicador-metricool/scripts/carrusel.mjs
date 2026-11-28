@@ -2,7 +2,7 @@
  * Carrusel: toma UNA imagen por carrera/familia de una carpeta y arma el borrador.
  *
  *   node scripts/carrusel.mjs --config config/mi-marca.json \
- *     --carpeta "D:\FB-PROYECT\ADS_2027" \
+ *     --carpeta "C:\ruta\a\tus\imagenes" \
  *     --copy mi-copy.txt --fecha 2026-12-01T12:00:00 --subir
  *
  * Las familias se detectan por el prefijo del nombre: ADM_1.png y ADM_2.png

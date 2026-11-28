@@ -148,7 +148,7 @@ while ([string]::IsNullOrWhiteSpace($BlogId)) { $BlogId = (Read-Host "  Escribi 
 Write-Host ""
 if (-not $NoInteractivo) {
   Write-Host "  Pregunta 3: tu WhatsApp con codigo de pais, solo numeros?" -ForegroundColor White
-  Write-Host "  (ejemplo Argentina: 5493756412101)" -ForegroundColor Gray
+  Write-Host "  (ejemplo Argentina: 5491100000000)" -ForegroundColor Gray
 }
 if (-not $Whatsapp) { $Whatsapp = Read-Host "  WhatsApp (solo numeros)" }
 $Whatsapp = ($Whatsapp -replace '\D', '')
